@@ -1,0 +1,56 @@
+/* Basic Bracket Styling */
+.bracket-container {
+    display: flex;
+}
+
+.bracket-round {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-grow: 1;
+    min-width: 200px; /* Ensure rounds have some width */
+}
+
+.bracket-match {
+    position: relative;
+    margin: 2rem 0;
+    background-color: #f9fafb; /* gray-50 */
+    border: 1px solid #e5e7eb; /* gray-200 */
+    border-radius: 0.375rem; /* rounded-md */
+}
+
+/* This creates the horizontal line connecting to the next match */
+.bracket-match::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateX(100%);
+    width: 2rem; /* Half the margin between rounds */
+    height: 2px;
+    background-color: #d1d5db; /* gray-300 */
+}
+
+.bracket-round:last-child .bracket-match::after {
+    display: none;
+}
+
+/* This creates the vertical lines connecting pairs of matches */
+.bracket-match:nth-child(odd)::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -2rem; /* Half the margin */
+    transform: translateX(2rem); /* Move it to the space between rounds */
+    width: 2px;
+    height: calc(100% + 4rem); /* 100% of match height + top/bottom margin */
+    background-color: #d1d5db; /* gray-300 */
+}
+
+.bracket-round:first-child .bracket-match::before, .bracket-round:first-child .bracket-match::after {
+    display: none;
+}
+
+.team {
+    padding: 0.5rem;
+}

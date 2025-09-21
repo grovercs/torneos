@@ -1,0 +1,45 @@
+1. Asistente de Configuración de Torneo
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: El asistente inicial para la creación de un nuevo torneo. Guía al usuario a través de la definición del nombre del torneo, fechas, horario diario (horas de inicio/fin y tamaño de slot), número y nombres de las pistas (con colores opcionales), categorías y número de parejas por categoría (Oro, Plata A, Plata B, Bronce), y las reglas de juego del torneo. También incluye secciones para la entrada inicial de restricciones de horario por persona y bloqueos de pista.
+2. Gestión de Disponibilidades y Bloqueos
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Una pantalla dedicada a la gestión de la indisponibilidad de los jugadores y el bloqueo de las pistas para un torneo de pádel. Para la indisponibilidad de los jugadores, permite a los usuarios introducir franjas horarias específicas en las que los jugadores individuales no puedan jugar, y el sistema cruza automáticamente esta información para determinar la disponibilidad de la pareja. Para el bloqueo de las pistas, presenta una representación visual del horario de las pistas (similar a la cuadrícula principal del calendario) donde los usuarios pueden seleccionar y marcar franjas horarias específicas como no disponibles debido a otros eventos, con una opción para añadir un motivo del bloqueo. La pantalla distingue claramente entre las restricciones basadas en los jugadores y los bloqueos de las pistas. Todo el texto de la pantalla está en español.
+3. Gestión de Parejas y Jugadores
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Una pantalla para la gestión centralizada de las parejas y los jugadores inscritos en un torneo de pádel. Muestra una lista clara de todas las parejas, organizadas o filtrables por las categorías específicas del torneo: Oro, Plata A, Plata B y Bronce. Para cada pareja, se visualizan los nombres de los jugadores que la componen y la categoría asignada. La interfaz incluye botones o acciones intuitivas para: añadir una nueva pareja (lo que abriría un formulario modal para ingresar los nombres de los jugadores y seleccionar una de las categorías predefinidas: Oro, Plata A, Plata B, Bronce), editar una pareja existente (permitiendo modificar los nombres de los jugadores o cambiar su categoría entre Oro, Plata A, Plata B, Bronce), y eliminar una pareja. Opcionalmente, podría haber una vista rápida del estado de disponibilidad general de la pareja o un enlace directo para editar sus restricciones de horario. Toda la pantalla y sus interacciones están en español.
+4. Cuadrícula de Calendario Completa y Editable
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: La vista principal de la cuadrícula del calendario para la aplicación de torneos de pádel. El eje Y representa las horas del día, respetando las horas de inicio y fin y el tamaño de los slots definidos en la configuración del torneo. El eje X muestra las pistas con su nombre y color de identificación en el encabezado (ej: 'Ribera (azul)', 'Ribera (negra)'). Cada celda de la cuadrícula (slot x pista) puede estar en uno de los siguientes estados: vacía, bloqueada (con un color o patrón de rayado), o programada (mostrando los nombres de las parejas que juegan en ese partido). Los partidos programados tienen un color de fondo que indica la categoría (Oro, Plata A, Plata B, Bronce). La cuadrícula permite interacciones como arrastrar y soltar partidos para reubicarlos, editar detalles de un partido, bloquear/desbloquear slots, y abrir un modal para registrar los resultados del partido.
+Botón "Replanificar": Ubicado en la esquina superior derecha de la cuadrícula (junto a las opciones de exportación), es un botón con un icono de flechas circulares o texto claro. Al hacer clic, inicia el proceso de optimización del calendario para los partidos no fijados.
+Opción "Fijar partido": Implementado como un pequeño icono de "candado" o "alfiler
+
+puedes continuar a partir del punto 5 hasta llegar al 8 o 9
+
+
+¡Perfecto! Continuemos con las descripciones de las pantallas restantes, del punto 5 al 8.
+
+5. Grupos y Clasificación
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Una pantalla que muestre la clasificación de los grupos para cada categoría en un torneo de pádel. Presenta una tabla para cada categoría (Oro, Plata A, Plata B, Bronce) donde se listen las parejas y sus estadísticas relevantes: partidos jugados (PJ), partidos ganados (PG), partidos perdidos (PP), diferencia de sets (Sets +/-), diferencia de juegos (Juegos +/-), y puntos (Puntos). La pantalla permite visualizar los resultados de la fase de grupos y cómo se aplican los criterios de desempate (enfrentamiento directo, diferencia de sets, diferencia de juegos, suma de juegos a favor).
+6. Cuadro de Eliminatorias por Categoría
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Una pantalla que muestre el cuadro de eliminación directa (bracket) para cada categoría del torneo de pádel. Visualiza claramente el avance de las parejas a través de las rondas (cuartos, semifinales y finales), siguiendo las reglas de clasificación específicas de cada categoría (Oro, Plata A, Plata B, Bronce). Cada categoría tiene su propio bracket, y la interfaz permite una navegación fácil entre ellas. Se destacan visualmente a las parejas que avanzan y los resultados de los partidos ya jugados.
+7. Panel de Control del Torneo
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Una pantalla de dashboard general que sirva como punto de entrada y resumen para la aplicación de gestión de torneos de pádel. Toda la pantalla y su contenido están en español. Presenta un resumen visual claro del estado del torneo actual, incluyendo:
+Información general del torneo: nombre, fechas y estado (ej. 'En Curso', 'Finalizado').
+Estadísticas clave: número total de parejas inscritas, número de partidos programados, y porcentaje de partidos completados.
+Un área para 'Alertas y Notificaciones': donde se muestren avisos importantes como conflictos de planificación, partidos con resultados pendientes, o recordatorios.
+Tarjetas o botones de acceso rápido: organizados de forma lógica y ordenada, por ejemplo, en dos columnas o una fila prominente. Dirigen directamente a las secciones principales de la aplicación en este orden: 'Cuadrícula de Calendario', 'Gestión de Parejas y Jugadores', 'Grupos y Clasificación', y 'Cuadro de Eliminatorias'.
+El diseño es limpio, intuitivo y proporciona una visión general rápida para el usuario, todo en español.
+8. Planificación del Torneo IV Aniversario (Esta fue la primera pantalla que generamos, una vista general de la cuadrícula y reglas)
+
+Contexto: Aplicación web de escritorio para organizar torneos de pádel.
+Descripción: Esta pantalla muestra el horario detallado del Torneo de Pádel 'IV Aniversario' a través de múltiples días y pistas. El diseño es una cuadrícula donde las filas representan las franjas horarias y las columnas representan las pistas individuales, identificadas por su nombre y color. Los partidos se muestran dentro de estas franjas, indicando las parejas participantes y la categoría del partido. La pantalla también proporciona una sección con las reglas del torneo, incluyendo el formato de los partidos, la puntuación, los criterios de desempate y las reglas de clasificación para las diferentes categorías (Oro, Plata A, Plata B, Bronce).

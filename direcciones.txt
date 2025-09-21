@@ -1,0 +1,2 @@
+cd C:\Proyectos\gemini\torneo_app\backend
+GEMINI_MODEL=gemini-2.5-flash

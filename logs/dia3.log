@@ -1,0 +1,145 @@
+client:732 [vite] connecting...
+client:826 [vite] connected.
+react-dom_client.js?v=40a4175c:17995 Download the React DevTools for a better development experience: https://react.dev/link/react-devtools
+App.tsx:7 [App] Component mounted.
+App.tsx:7 [App] Component mounted.
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+TournamentDetails.tsx:40 [TournamentDetails] Component mounted with ID: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: []
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-09-21
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-09-21 Result: []
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: []
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-09-21
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-09-21 Result: []
+CalendarGrid.tsx:101 [CalendarGrid] useEffect triggered. tournamentId: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+CalendarGrid.tsx:59 [CalendarGrid] Fetching tournament and matches...
+CalendarGrid.tsx:101 [CalendarGrid] useEffect triggered. tournamentId: de9a952a-6bf2-4f34-aae3-99ead3037e2c
+CalendarGrid.tsx:59 [CalendarGrid] Fetching tournament and matches...
+CalendarGrid.tsx:65 [CalendarGrid] Tournament data fetched: {id: 'de9a952a-6bf2-4f34-aae3-99ead3037e2c', name: 'Torneo Baqueira', startDate: '2025-10-03T00:00:00.000Z', endDate: '2025-10-12T00:00:00.000Z', dailyStartTime: '15:30', …}
+CalendarGrid.tsx:66 [CalendarGrid] Raw Matches data fetched: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:67 [CalendarGrid] Court blocks data fetched: []
+CalendarGrid.tsx:78 [CalendarGrid] Unique match dates: (5) ['2025-10-03', '2025-10-07', '2025-10-08', '2025-10-10', '2025-10-12']
+CalendarGrid.tsx:85 [CalendarGrid] Setting selectedDate to first available match date: 2025-10-03
+CalendarGrid.tsx:96 [CalendarGrid] FetchData finished, loading set to false.
+CalendarGrid.tsx:127 [CalendarGrid] Generated time slots: (7) ['15:30', '16:30', '17:30', '18:30', '19:30', '20:30', '21:30']
+CalendarGrid.tsx:127 [CalendarGrid] Generated time slots: (7) ['15:30', '16:30', '17:30', '18:30', '19:30', '20:30', '21:30']
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-10-03
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: e13da875-134c-4f2b-9efe-b193a78a1ea2, Match Time: 2025-10-03T17:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: f2ca28be-c33f-456d-b151-72842ecf50d4, Match Time: 2025-10-03T18:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f, Match Time: 2025-10-03T21:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7e65dc41-72f2-480e-a383-095b68d6dfb7, Match Time: 2025-10-07T18:30:00.000Z, Processed Date: 2025-10-07, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 4c100c9c-3a9c-474d-a670-2a2d1552950d, Match Time: 2025-10-08T17:30:00.000Z, Processed Date: 2025-10-08, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7736c065-eb99-4db0-a54c-76de7f9e4d7f, Match Time: 2025-10-10T16:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 942363b5-a650-42f8-9ee2-b6fb3c3dfe1a, Match Time: 2025-10-10T20:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 2b7660bf-5990-417a-96ee-3435a5b61ae6, Match Time: 2025-10-12T15:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: cfc9e5db-b45b-48fb-b907-a2af44029f3a, Match Time: 2025-10-12T19:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-10-03 Result: (3) [{…}, {…}, {…}]
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-10-03
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: e13da875-134c-4f2b-9efe-b193a78a1ea2, Match Time: 2025-10-03T17:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: f2ca28be-c33f-456d-b151-72842ecf50d4, Match Time: 2025-10-03T18:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f, Match Time: 2025-10-03T21:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7e65dc41-72f2-480e-a383-095b68d6dfb7, Match Time: 2025-10-07T18:30:00.000Z, Processed Date: 2025-10-07, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 4c100c9c-3a9c-474d-a670-2a2d1552950d, Match Time: 2025-10-08T17:30:00.000Z, Processed Date: 2025-10-08, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7736c065-eb99-4db0-a54c-76de7f9e4d7f, Match Time: 2025-10-10T16:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 942363b5-a650-42f8-9ee2-b6fb3c3dfe1a, Match Time: 2025-10-10T20:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 2b7660bf-5990-417a-96ee-3435a5b61ae6, Match Time: 2025-10-12T15:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: cfc9e5db-b45b-48fb-b907-a2af44029f3a, Match Time: 2025-10-12T19:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-10-03 Result: (3) [{…}, {…}, {…}]
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Azul, Match Found: e13da875-134c-4f2b-9efe-b193a78a1ea2
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Negra, Match Found: f2ca28be-c33f-456d-b151-72842ecf50d4
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Negra, Match Found: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Azul, Match Found: e13da875-134c-4f2b-9efe-b193a78a1ea2
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Negra, Match Found: f2ca28be-c33f-456d-b151-72842ecf50d4
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Negra, Match Found: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f
+CalendarGrid.tsx:65 [CalendarGrid] Tournament data fetched: {id: 'de9a952a-6bf2-4f34-aae3-99ead3037e2c', name: 'Torneo Baqueira', startDate: '2025-10-03T00:00:00.000Z', endDate: '2025-10-12T00:00:00.000Z', dailyStartTime: '15:30', …}
+CalendarGrid.tsx:66 [CalendarGrid] Raw Matches data fetched: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:67 [CalendarGrid] Court blocks data fetched: []
+CalendarGrid.tsx:78 [CalendarGrid] Unique match dates: (5) ['2025-10-03', '2025-10-07', '2025-10-08', '2025-10-10', '2025-10-12']
+CalendarGrid.tsx:85 [CalendarGrid] Setting selectedDate to first available match date: 2025-10-03
+CalendarGrid.tsx:96 [CalendarGrid] FetchData finished, loading set to false.
+CalendarGrid.tsx:127 [CalendarGrid] Generated time slots: (7) ['15:30', '16:30', '17:30', '18:30', '19:30', '20:30', '21:30']
+CalendarGrid.tsx:127 [CalendarGrid] Generated time slots: (7) ['15:30', '16:30', '17:30', '18:30', '19:30', '20:30', '21:30']
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-10-03
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: e13da875-134c-4f2b-9efe-b193a78a1ea2, Match Time: 2025-10-03T17:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: f2ca28be-c33f-456d-b151-72842ecf50d4, Match Time: 2025-10-03T18:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f, Match Time: 2025-10-03T21:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7e65dc41-72f2-480e-a383-095b68d6dfb7, Match Time: 2025-10-07T18:30:00.000Z, Processed Date: 2025-10-07, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 4c100c9c-3a9c-474d-a670-2a2d1552950d, Match Time: 2025-10-08T17:30:00.000Z, Processed Date: 2025-10-08, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7736c065-eb99-4db0-a54c-76de7f9e4d7f, Match Time: 2025-10-10T16:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 942363b5-a650-42f8-9ee2-b6fb3c3dfe1a, Match Time: 2025-10-10T20:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 2b7660bf-5990-417a-96ee-3435a5b61ae6, Match Time: 2025-10-12T15:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: cfc9e5db-b45b-48fb-b907-a2af44029f3a, Match Time: 2025-10-12T19:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-10-03 Result: (3) [{…}, {…}, {…}]
+CalendarGrid.tsx:132 [CalendarGrid Filter] All matches received: (9) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+CalendarGrid.tsx:133 [CalendarGrid Filter] Selected date for filtering: 2025-10-03
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: e13da875-134c-4f2b-9efe-b193a78a1ea2, Match Time: 2025-10-03T17:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: f2ca28be-c33f-456d-b151-72842ecf50d4, Match Time: 2025-10-03T18:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f, Match Time: 2025-10-03T21:30:00.000Z, Processed Date: 2025-10-03, Selected Date: 2025-10-03, Match: true
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7e65dc41-72f2-480e-a383-095b68d6dfb7, Match Time: 2025-10-07T18:30:00.000Z, Processed Date: 2025-10-07, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 4c100c9c-3a9c-474d-a670-2a2d1552950d, Match Time: 2025-10-08T17:30:00.000Z, Processed Date: 2025-10-08, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 7736c065-eb99-4db0-a54c-76de7f9e4d7f, Match Time: 2025-10-10T16:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 942363b5-a650-42f8-9ee2-b6fb3c3dfe1a, Match Time: 2025-10-10T20:30:00.000Z, Processed Date: 2025-10-10, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: 2b7660bf-5990-417a-96ee-3435a5b61ae6, Match Time: 2025-10-12T15:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:136 [CalendarGrid Filter] Match ID: cfc9e5db-b45b-48fb-b907-a2af44029f3a, Match Time: 2025-10-12T19:30:00.000Z, Processed Date: 2025-10-12, Selected Date: 2025-10-03, Match: false
+CalendarGrid.tsx:139 [CalendarGrid] Filtering matches for date: 2025-10-03 Result: (3) [{…}, {…}, {…}]
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Azul, Match Found: e13da875-134c-4f2b-9efe-b193a78a1ea2
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Negra, Match Found: f2ca28be-c33f-456d-b151-72842ecf50d4
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Negra, Match Found: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 15:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 16:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Azul, Match Found: e13da875-134c-4f2b-9efe-b193a78a1ea2
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 17:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 18:30, Court: Ribera Negra, Match Found: f2ca28be-c33f-456d-b151-72842ecf50d4
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 19:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 20:30, Court: Ribera Negra, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Azul, Match Found: None
+CalendarGrid.tsx:191 [CalendarGrid Render] Slot: 21:30, Court: Ribera Negra, Match Found: 6eecb6d5-6fa2-4660-9ae6-9c113bae3a6f

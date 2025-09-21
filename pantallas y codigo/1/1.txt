@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Torneo de Pádel</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .table-container {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 1200px;
+        }
+        th, td {
+            border: 1px solid #d1d5db;
+            padding: 4px 6px;
+            text-align: center;
+            font-size: 10px;
+            height: 40px;
+        }
+        th {
+            background-color: #e5e7eb;
+            font-weight: 700;
+        }
+        .header-day {
+            background-color: #a7f3d0;
+            color: #064e3b;
+            font-size: 12px;
+        }
+        .court-header {
+            color: white;
+            font-weight: 500;
+        }
+        .ribera-azul {
+            background-color: #3b82f6;
+        }
+        .ribera-negra {
+            background-color: #1f2937;
+        }
+        .time-cell {
+            background-color: #f3f4f6;
+            font-weight: 500;
+            width: 50px;
+        }
+        .match-cell {
+            background-color: #fef9c3;
+            vertical-align: middle;
+            position: relative;
+        }
+        .match-cell.oro { background-color: #fef08a; }
+        .match-cell.plata-a { background-color: #d1d5db; }
+        .match-cell.plata-b { background-color: #e5e7eb; }
+        .match-cell.bronce { background-color: #fde68a; }
+        .final { background-color: #a7f3d0; }
+        .player-names {
+            line-height: 1.2;
+        }
+        .category-tag {
+            font-size: 9px;
+            font-weight: 500;
+            position: absolute;
+            top: 2px;
+            right: 2px;
+            background-color: rgba(255,255,255,0.7);
+            padding: 1px 3px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+<h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">Planificación del Torneo IV Aniversario</h1>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th class="header-day" colspan="3">VIERNES (AZUL)</th>
+<th class="header-day" colspan="3">VIERNES (NEGRA)</th>
+<th class="header-day" colspan="3">LUNES</th>
+<th class="header-day" colspan="3">MARTES</th>
+<th class="header-day" colspan="3">MIÉRCOLES</th>
+</tr>
+<tr>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="time-cell">17:30h</td>
+<td class="match-cell oro"><div class="player-names">AROA/M. SANTA<br/>FRANCIS/JAVI</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">18h</td>
+<td class="match-cell plata-a"><div class="player-names">LARA/DANIELA<br/>NATALIA/MONTSE</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">17h</td>
+<td class="match-cell plata-a"><div class="player-names">SUSANA/MARI<br/>ARROYO/M. SANTA</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">17:30h</td>
+<td class="match-cell plata-a"><div class="player-names">JUAN/ALEXANDRA<br/>PAULA/MARI</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">18h</td>
+<td class="match-cell plata-a"><div class="player-names">JUAN/ALEXANDRA<br/>PAULA/MARI</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">18h</td>
+<td class="match-cell plata-a"><div class="player-names">MIKI/MARC<br/>ADRIÁN/PAU</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">18:30h</td>
+<td class="match-cell plata-a"><div class="player-names">NATALIA/MONTSE<br/>POL/ABEL</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell oro"><div class="player-names">ALEXANDRA/GLORIA<br/>SUSANA/VERÓNICA</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">19:30h</td>
+<td class="match-cell oro"><div class="player-names">PAKI/MIKI<br/>FRANCIS/VALENTINO</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">17:30h</td>
+<td class="match-cell plata-b"><div class="player-names">REBECA/LALI<br/>ROBERT/DANIELA</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">17h</td>
+<td class="match-cell plata-b"><div class="player-names">CRISTIAN/AGUS<br/>PRISCILA/MARC</div><span class="category-tag">PLATA B</span></td>
+</tr>
+<tr>
+<td class="time-cell">18:30h</td>
+<td class="match-cell plata-a"><div class="player-names">POL/ABEL<br/>ELENA/PAU</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell plata-a"><div class="player-names">JUAN/ALEXANDRA<br/>TELMA/PAU</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">18h</td>
+<td class="match-cell oro"><div class="player-names">AROA/M. SANTA<br/>VALENTINO/PAKI</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">18:30h</td>
+<td class="match-cell oro"><div class="player-names">JUAN/ALEXANDRA<br/>PACO/ADRI</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell oro"><div class="player-names">FRANCIS/VALENTINO<br/>ELENA/PAU</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell plata-b"><div class="player-names">CARLOS DE GEA/<br/>JERO/GABRIEL</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">19:30h</td>
+<td class="match-cell oro"><div class="player-names">NATALIA/MONTSE<br/>TELMA/PAU</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell oro"><div class="player-names">JUAN/ALEXANDRA<br/>ENRIC/ANDRÉS</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell oro"><div class="player-names">ENRIC/ANDRÉS<br/>PEDRO/ADRI</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">18:30h</td>
+<td class="match-cell plata-b"><div class="player-names">JOSÉ M./<br/>JUAN L./PACO</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">18h</td>
+<td class="match-cell plata-b"><div class="player-names">RENATA/SARA<br/>SUSANA/VERÓNICA</div><span class="category-tag">PLATA B</span></td>
+</tr>
+<tr>
+<td class="time-cell">19:30h</td>
+<td class="match-cell oro"><div class="player-names">DENIS/PAL-MIKI<br/>JERO/GABRIEL</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell oro"><div class="player-names">LARA/DANIELA<br/>LAURA/JUDITH</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell plata-a"><div class="player-names">LAURA/JUDITH<br/>LARA/DANIELA</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">19:30h</td>
+<td class="match-cell plata-a"><div class="player-names"></div></td>
+<td class="time-cell">20h</td>
+<td class="match-cell plata-a"><div class="player-names">ELENA/PAU<br/>ANGEL/ALVARO</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell oro"><div class="player-names">SARA/PETRO<br/>ANGELA/ALVARO</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20:30h</td>
+<td class="match-cell plata-b"><div class="player-names">MARC-BECA<br/>BECA/JONATHAN</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell oro"><div class="player-names">LARA/DANIELA<br/>MARIA/IRENE</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell oro"><div class="player-names">LAURA/JUDITH<br/>NATALIA/MONTSE</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">19:30h</td>
+<td class="match-cell plata-b"><div class="player-names">SARA/PETRO<br/>JOSÉ/JONATHAN</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">19h</td>
+<td class="match-cell plata-b"><div class="player-names">QUERGA/VICTOR<br/>DIEGO/DIONI</div><span class="category-tag">PLATA B</span></td>
+</tr>
+<tr>
+<td class="time-cell">20:30h</td>
+<td class="match-cell plata-b"><div class="player-names">ALEX/NICO<br/>PACO/ADRIÁN</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell plata-b"><div class="player-names">DENIS/PAL-MIKI<br/>SUSANA/VERÓNICA</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell oro"><div class="player-names">ADRI/MARTI<br/>ENRIC/ANDRÉS</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20:30h</td>
+<td class="match-cell oro"><div class="player-names">PAU/MARC<br/>MIKI/MARC</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell oro"><div class="player-names">GROSSO/BRUNO<br/>MIKI/MARC</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell plata-b"><div class="player-names">BECA/JONATHAN<br/>ALEX/NICO</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">21:30h</td>
+<td class="match-cell plata-a"><div class="player-names">ELENA/PAU<br/>DENIS/PAL-MIKI</div><span class="category-tag">PLATA A</span></td>
+<td class="time-cell">22h</td>
+<td class="match-cell oro"><div class="player-names">NATALIA/MONTSE<br/>LAURA/JUDITH</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">22h</td>
+<td class="match-cell oro"><div class="player-names">MARIA/IRENE<br/>ALEX/TONI</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">20:30h</td>
+<td class="match-cell plata-b"><div class="player-names">ALEX/NICO<br/>LANZA/REYES</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">20h</td>
+<td class="match-cell plata-b"><div class="player-names">ELENA/PAU<br/>ANGEL/ALVARO</div><span class="category-tag">PLATA B</span></td>
+</tr>
+<tr>
+<td class="time-cell">21:30h</td>
+<td class="match-cell oro"><div class="player-names">LAURA/JUDITH<br/>FERNANDO/LUIS</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">22h</td>
+<td class="match-cell oro"><div class="player-names">SARA/PETRO<br/>9-14 Y 15</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell oro"><div class="player-names">SUSANA/MARI<br/>MARC Y CARLOS</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">21:30h</td>
+<td class="match-cell oro"><div class="player-names">SARA/PETRO<br/>14-15 Y 15</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">22h</td>
+<td class="match-cell oro"><div class="player-names">DENIS/PAL-MIKI<br/>ADRIÁN/PAU</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">22h</td>
+<td class="match-cell oro"><div class="player-names">LAURA/JUDITH<br/>FERNANDO/LUIS</div><span class="category-tag">ORO</span></td>
+<td class="time-cell">22:30h</td>
+<td class="match-cell plata-a"><div class="player-names"></div></td>
+<td class="time-cell"></td>
+<td class="match-cell"></td>
+<td class="time-cell"></td>
+<td class="match-cell"></td>
+<td class="time-cell">21:30h</td>
+<td class="match-cell plata-b"><div class="player-names">PACO/ADRIÁN<br/>LANZA/REYES</div><span class="category-tag">PLATA B</span></td>
+<td class="time-cell">21h</td>
+<td class="match-cell plata-b"><div class="player-names">CRISTIAN/AGUS<br/>ANDREINA/LUC</div><span class="category-tag">PLATA B</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+<h1 class="text-2xl font-bold text-gray-800 mb-6 text-center">Fase Final</h1>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th class="header-day" colspan="3">SÁBADO</th>
+<th class="header-day" colspan="3">DOMINGO</th>
+</tr>
+<tr>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+<th>HORA</th>
+<th class="court-header ribera-azul">RIBERA (AZUL)</th>
+<th>HORA</th>
+<th class="court-header ribera-negra">RIBERA (NEGRA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="time-cell">17:30h</td>
+<td class="match-cell plata-a"><div class="player-names">CUARTOS PLATA A</div></td>
+<td class="time-cell">18h</td>
+<td class="match-cell plata-b"><div class="player-names">CUARTOS PLATA B</div></td>
+<td class="time-cell">10h</td>
+<td class="match-cell final"><div class="player-names">FINAL BRONCE</div></td>
+<td class="time-cell">10h</td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell">18:30h</td>
+<td class="match-cell plata-a"><div class="player-names">CUARTOS PLATA A</div></td>
+<td class="time-cell">19h</td>
+<td class="match-cell plata-b"><div class="player-names">CUARTOS PLATA B</div></td>
+<td class="time-cell">11h</td>
+<td class="match-cell final"><div class="player-names">FINAL PLATA B</div></td>
+<td class="time-cell">11h</td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell">19:30h</td>
+<td class="match-cell plata-a"><div class="player-names">CUARTOS PLATA A</div></td>
+<td class="time-cell">20h</td>
+<td class="match-cell plata-a"><div class="player-names">CUARTOS PLATA A</div></td>
+<td class="time-cell">12h</td>
+<td class="match-cell final"><div class="player-names">FINAL PLATA A</div></td>
+<td class="time-cell">12h</td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell">20:30h</td>
+<td class="match-cell plata-b"><div class="player-names">CUARTOS PLATA B</div></td>
+<td class="time-cell">21h</td>
+<td class="match-cell plata-b"><div class="player-names">CUARTOS PLATA B</div></td>
+<td class="time-cell">13h</td>
+<td class="match-cell final"><div class="player-names">FINAL ORO</div></td>
+<td class="time-cell">13h</td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell">21:30h</td>
+<td class="match-cell bronce"><div class="player-names">SEMIFINAL BRONCE</div></td>
+<td class="time-cell">22h</td>
+<td class="match-cell bronce"><div class="player-names"></div></td>
+<td class="time-cell"></td>
+<td></td>
+<td class="time-cell"></td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell">22:30h</td>
+<td class="match-cell plata-b"><div class="player-names">SEMIFINAL PLATA B</div></td>
+<td class="time-cell"></td>
+<td class="match-cell plata-b"><div class="player-names"></div></td>
+<td class="time-cell"></td>
+<td></td>
+<td class="time-cell"></td>
+<td></td>
+</tr>
+<tr>
+<td class="time-cell"></td>
+<td class="match-cell oro"><div class="player-names">SEMIFINALES ORO</div></td>
+<td class="time-cell">21h</td>
+<td class="match-cell oro"><div class="player-names"></div></td>
+<td class="time-cell"></td>
+<td></td>
+<td class="time-cell"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-6 mb-8 text-sm text-gray-700 space-y-4">
+<div>
+<h3 class="font-bold text-base text-gray-800 mb-2">FORMATO DE LOS PARTIDOS:</h3>
+<ol class="list-decimal list-inside space-y-1">
+<li>PARTIDO AL MEJOR DE 3 SETS CON PUNTO DE ORO. EL 3er SET TIE BREAK A 11 PUNTOS SIN DIFERENCIA DE 2.</li>
+<li>PARTIDO GANADO 3 PUNTOS.</li>
+<li>A PARTIR DE SEMIS PARTIDOS A 3 SETS CON PUNTO DE ORO.</li>
+</ol>
+</div>
+<div>
+<h3 class="font-bold text-base text-gray-800 mb-2">CASO DE EMPATE A PUNTOS ENTRE PAREJAS:</h3>
+<ol class="list-decimal list-inside space-y-1">
+<li>ENFRENTAMIENTO DIRECTO.</li>
+<li>DIFERENCIA DE SETS A FAVOR Y EN CONTRA DE CADA PAREJA.</li>
+<li>DIFERENCIA DE JUEGOS.</li>
+<li>SUMA DE JUEGOS A FAVOR.</li>
+</ol>
+</div>
+<div>
+<h3 class="font-bold text-base text-gray-800 mb-2">ORO:</h3>
+<p>SE CLASIFICAN LOS 2 PRIMEROS DE CADA GRUPO Y JUEGAN SEMIFINALES.</p>
+<h3 class="font-bold text-base text-gray-800 mt-4 mb-2">PLATA:</h3>
+<p>SE CLASIFICAN LOS 2 PRIMEROS DE CADA GRUPO Y JUEGAN CUARTOS DE FINAL.</p>
+<h3 class="font-bold text-base text-gray-800 mt-4 mb-2">PLATA B:</h3>
+<p>SE CLASIFICAN LOS 8 MEJORES Y JUEGAN CUARTOS DE FINAL, ES DECIR, LOS 5 PRIMEROS DE CADA GRUPO DE FORMA AUTOMÁTICA Y LOS 3 MEJORES SEGUNDOS. CRITERIOS PARA MEJORES SEGUNDOS:</p>
+<ol class="list-decimal list-inside space-y-1">
+<li>DIFERENCIA DE SETS A FAVOR Y EN CONTRA DE CADA PAREJA.</li>
+<li>DIFERENCIA DE JUEGOS.</li>
+<li>SUMA DE JUEGOS A FAVOR.</li>
+</ol>
+<p class="mt-2">EN EL GRUPO DE 5, LOS PTOS Y PARTIDOS NO SE TENDRÁN EN CUENTA CON EL RESULTADO DEL ÚLTIMO CLASIFICADO.</p>
+<h3 class="font-bold text-base text-gray-800 mt-4 mb-2">BRONCE:</h3>
+<p>SE CLASIFICAN LOS 2 PRIMEROS DE CADA GRUPO Y JUEGAN SEMIFINALES.</p>
+</div>
+</div>
+<footer class="mt-12">
+<div class="max-w-4xl mx-auto">
+<div class="bg-white rounded-lg shadow-md p-4 flex items-center justify-between">
+<span class="material-icons text-gray-600">mic</span>
+<input class="flex-grow mx-4 px-4 py-2 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Pregunta al Asistente de IA" type="text"/>
+<button class="bg-blue-500 text-white px-4 py-2 rounded-full hover:bg-blue-600 transition-colors flex items-center">
+<span class="hidden md:inline">Simplificame el documento</span>
+<span class="material-icons md:ml-2">send</span>
+</button>
+<button class="text-gray-500 hover:text-gray-700 ml-2">
+<span class="material-icons">more_vert</span>
+</button>
+</div>
+</div>
+</footer>
+
+</body></html>

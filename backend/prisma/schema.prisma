@@ -1,0 +1,156 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Tournament {
+  id                   String               @id @default(uuid())
+  name                 String
+  startDate            DateTime
+  endDate              DateTime
+  dailyStartTime       String
+  dailyEndTime         String
+  slotSizeMinutes      Int
+  gameRules            String
+  tieBreakCriteria     String
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  courts               Court[]
+  categories           Category[]
+  pairs                Pair[]
+  matches              Match[]
+  playerAvailabilities PlayerAvailability[]
+  courtBlocks          CourtBlock[]
+  players              Player[]
+}
+
+model Category {
+  id           String     @id @default(uuid())
+  name         String
+  tournamentId String
+  tournament   Tournament @relation(fields: [tournamentId], references: [id])
+  numPairs     Int        @default(0)
+  pairs        Pair[]
+  groups       Group[]
+  matches      Match[]
+
+  @@unique([name, tournamentId])
+}
+
+model Court {
+  id           String       @id @default(uuid())
+  name         String
+  color        String?
+  tournamentId String
+  tournament   Tournament   @relation(fields: [tournamentId], references: [id])
+  matches      Match[]
+  courtBlocks  CourtBlock[]
+}
+
+model Player {
+  id                   String               @id @default(uuid())
+  name                 String               @unique
+  pairsAsPlayer1       Pair[]               @relation("Player1InPair")
+  pairsAsPlayer2       Pair[]               @relation("Player2InPair")
+  playerAvailabilities PlayerAvailability[]
+  tournaments          Tournament[]
+}
+
+model Pair {
+  id             String          @id @default(uuid())
+  player1Id      String
+  player1        Player          @relation("Player1InPair", fields: [player1Id], references: [id])
+  player2Id      String
+  player2        Player          @relation("Player2InPair", fields: [player2Id], references: [id])
+  categoryId     String
+  category       Category        @relation(fields: [categoryId], references: [id])
+  tournamentId   String
+  tournament     Tournament      @relation(fields: [tournamentId], references: [id])
+  matchesAsPair1 Match[]         @relation("Pair1Matches")
+  matchesAsPair2 Match[]         @relation("Pair2Matches")
+  groups         Group[]
+  groupStandings GroupStanding[]
+}
+
+model Group {
+  id         String          @id @default(uuid())
+  name       String
+  categoryId String
+  category   Category        @relation(fields: [categoryId], references: [id])
+  pairs      Pair[]
+  standings  GroupStanding[]
+  matches    Match[]
+
+  @@unique([name, categoryId])
+}
+
+model GroupStanding {
+  id              String @id @default(uuid())
+  groupId         String
+  group           Group  @relation(fields: [groupId], references: [id])
+  pairId          String
+  pair            Pair   @relation(fields: [pairId], references: [id])
+  matchesPlayed   Int    @default(0)
+  matchesWon      Int    @default(0)
+  matchesLost     Int    @default(0)
+  setsDifference  Int    @default(0)
+  gamesDifference Int    @default(0)
+  points          Int    @default(0)
+
+  @@unique([groupId, pairId])
+}
+
+model Match {
+  id           String     @id @default(uuid())
+  tournamentId String
+  tournament   Tournament @relation(fields: [tournamentId], references: [id])
+  courtId      String?
+  court        Court?     @relation(fields: [courtId], references: [id])
+  time         DateTime?
+  pair1Id      String?
+  pair1        Pair?      @relation("Pair1Matches", fields: [pair1Id], references: [id])
+  pair2Id      String?
+  pair2        Pair?      @relation("Pair2Matches", fields: [pair2Id], references: [id])
+  score        String?
+  winnerId     String? // ID of the winning pair
+  groupId      String?
+  group        Group?     @relation(fields: [groupId], references: [id])
+  categoryId   String
+  category     Category   @relation(fields: [categoryId], references: [id])
+
+  // Fields for Elimination Bracket
+  type         String     @default("GROUP_STAGE") // GROUP_STAGE or ELIMINATION
+  round        Int?       // The round number in the bracket (e.g., 1 for quarter-finals)
+  order        Int?       // The order of the match within the round
+  placeholder1 String?    // e.g., "Winner of Group A"
+  placeholder2 String?    // e.g., "Runner-up of Group B"
+}
+
+model PlayerAvailability {
+  id          String    @id @default(uuid())
+  playerId    String
+  player      Player    @relation(fields: [playerId], references: [id])
+  tournamentId String
+  tournament  Tournament @relation(fields: [tournamentId], references: [id])
+  date        DateTime
+  timeSlot    String // e.g., "09:00-10:00"
+}
+
+model CourtBlock {
+  id          String    @id @default(uuid())
+  courtId     String
+  court       Court     @relation(fields: [courtId], references: [id])
+  tournamentId String
+  tournament  Tournament @relation(fields: [tournamentId], references: [id])
+  date        DateTime
+  timeSlot    String // e.g., "09:00-10:00"
+  reason      String?
+}
